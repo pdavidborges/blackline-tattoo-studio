@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        .azul{
+            width: 500px;
+            height: 500px;
+            background-color: #0172b3;
+            position: relative;
+        }
+
+        .vermelho{
+            width: 200px;
+            height: 200px;
+            background-color: #b10101;
+            /*posição em relação ao elemento PAI (desde que tenha position)*/
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            z-index: 1;
+        }
+
+        .verde{
+            width: 200px;
+            height: 200px;
+            background-color: #007423;
+            /*posição em relação ao elemento PAI (desde que tenha position)*/
+            position: fixed;
+            bottom: 100px;
+            right: 100px;
+            z-index: 2;
+        }
+
+
+    </style>
+
+</head>
+<body>
+
+    <div class="azul">
+
+        <div class="vermelho"></div>
+        <div class="verde"></div>
+
+    </div>
+
+</body>
+</html>
